@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Complete E-Commerce Layout</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Style<span>Shop</span></div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                <a href="#"><i class="fas fa-user"></i></a>
+                <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>New Summer Collection 2024</h1>
+            <p>Discover the latest trends in fashion with up to 50% off on all items.</p>
+            <a href="#shop" class="btn">Shop Now</a>
+        </div>
+    </section>
+    <section class="features">
+        <div class="feature-box">
+            <i class="fas fa-shipping-fast"></i>
+            <h3>Free Shipping</h3>
+            <p>On all orders over $100</p>
+        </div>
+        <div class="feature-box">
+            <i class="fas fa-undo"></i>
+            <h3>Easy Returns</h3>
+            <p>30-day money back guarantee</p>
+        </div>
+        <div class="feature-box">
+            <i class="fas fa-headset"></i>
+            <h3>24/7 Support</h3>
+            <p>Dedicated support anytime</p>
+        </div>
+        <div class="feature-box">
+            <i class="fas fa-lock"></i>
+            <h3>Secure Payment</h3>
+            <p>100% secure payment</p>
+        </div>
+    </section>
+    <section id="shop" class="products">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <span class="badge">New</span>
+                <div class="product-image">
+                    <img src="https://picsum.photos/seed/shoe1/400/400" alt="Product">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Footwear</span>
+                    <h3 class="product-title">Running Sports Pro</h3>
+                    <span class="product-price">$129.99</span>
+                    <button class="btn-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://picsum.photos/seed/watch1/400/400" alt="Product">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Accessories</span>
+                    <h3 class="product-title">Classic Gold Watch</h3>
+                    <span class="product-price">$249.50</span>
+                    <button class="btn-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <span class="badge" style="background: red;">Sale</span>
+                <div class="product-image">
+                    <img src="https://picsum.photos/seed/bag1/400/400" alt="Product">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Bags</span>
+                    <h3 class="product-title">Leather Travel Bag</h3>
+                    <span class="product-price"><del style="color:#999; font-size:0.9rem;">$180</del> $120.00</span>
+                    <button class="btn-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://picsum.photos/seed/glasses1/400/400" alt="Product">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Eyewear</span>
+                    <h3 class="product-title">Sun Protection UV</h3>
+                    <span class="product-price">$45.00</span>
+                    <button class="btn-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://picsum.photos/seed/jacket1/400/400" alt="Product">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Men</span>
+                    <h3 class="product-title">Denim Jacket Blue</h3>
+                    <span class="product-price">$89.99</span>
+                    <button class="btn-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://picsum.photos/seed/tshirt1/400/400" alt="Product">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Women</span>
+                    <h3 class="product-title">C Casual T-Shirt</h3>
+                    <span class="product-price">$25.00</span>
+                    <button class="btn-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://picsum.photos/seed/headphone1/400/400" alt="Product">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Electronics</span>
+                    <h3 class="product-title">Wireless Headset</h3>
+                    <span class="product-price">$199.99</span>
+                    <button class="btn-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <span class="badge" style="background: green;">Hot</span>
+                <div class="product-image">
+                    <img src="https://picsum.photos/seed/sneaker2/400/400" alt="Product">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Footwear</span>
+                    <h3 class="product-title">Urban Sneakers</h3>
+                    <span class="product-price">$75.00</span>
+                    <button class="btn-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="categories" class="categories-section">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="category-grid">
+            <div class="category-item">
+                <img src="https://picsum.photos/seed/menstyle/600/400" alt="Men">
+                <div class="category-text">Men</div>
+            </div>
+            <div class="category-item">
+                <img src="https://picsum.photos/seed/womenstyle/600/400" alt="Women">
+                <div class="category-text">Women</div>
+            </div>
+            <div class="category-item">
+                <img src="https://picsum.photos/seed/access/600/400" alt="Accessories">
+                <div class="category-text">Accessories</div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p style="margin-bottom: 20px; color: #666;">Have a question or need help? Fill out the form or contact
+                    us directly.</p>
+
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>123 Fashion Street, New karachi, USA</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <span>03241092576</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>support@styleshop.com</span>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3>Send us a Message</h3>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-control" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section class="newsletter">
+        <h2>Subscribe to our Newsletter</h2>
+        <p>Get the latest updates and offers directly in your inbox.</p>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo">Style<span>Shop</span></div>
+                <p style="margin-top: 15px; font-size: 0.9rem;">Your one-stop destination for premium fashion and
+                    accessories. Quality meets style.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 StyleShop. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
